@@ -1,5 +1,5 @@
 ### Cloudflare AI Chat Assistant
-A high-performance, edge-native AI chat application built for the Cloudflare Software Engineering Internship. This project demonstrates a full-stack implementation using Cloudflare Workers, Meta's Llama 3.3, and a custom-built responsive UI.
+A high performance, AI chat application built for the Cloudflare Software Engineering Internship. This project demonstrates a full-stack implementation using Cloudflare Workers, Meta's Llama 3.3, and a custom built responsive UI made by me.
 
 ### Live Demo
 https://cf-chatbot.mtrey0220.workers.dev
@@ -8,7 +8,7 @@ https://cf-chatbot.mtrey0220.workers.dev
 This project is designed as a single-unit Edge Worker, separating logic into three core components:
 
 1. The UI Component (Frontend)
-The Worker serves a custom-styled interface. It uses Vanilla JavaScript to manage the chat stream and handle API communication without the need for heavy frameworks.
+The Worker serves a custom interface. It uses JavaScript to manage the chat stream and handle API communication without the need for heavy frameworks.
 
 2. The LLM Component (Intelligence)
 Powered by @cf/meta/llama-3.3-70b-instruct-fp8-fast. This model provides reasonible reasoning while maintaining the low-latency required for a responsive chat experience.
@@ -24,3 +24,8 @@ Runtime: Cloudflare Workers (V8 Isolate)
 AI Model: Llama 3.3 70B
 
 Dev Tools: Wrangler CLI
+
+### Author
+---
+Trey Mitchell
+B.S. Mathematics | Minor in Computer Science
